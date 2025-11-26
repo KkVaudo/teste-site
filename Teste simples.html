@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Coat Guy — "No, I'm Not a Human"</title>
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0c10;
+      --card:#0f1116;
+      --accent:#9fb8ff;
+      --muted:#9aa0b1;
+      --glass: rgba(255,255,255,0.03);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: radial-gradient(1200px 600px at 10% 10%, rgba(159,184,255,0.06), transparent), var(--bg);
+      color:#E7ECFF;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+    }
+
+    /* Page layout */
+    .container{
+      max-width:1100px;
+      margin:40px auto;
+      padding:28px;
+      display:grid;
+      grid-template-columns: 1fr 380px;
+      gap:28px;
+    }
+
+    /* Hero / left */
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:var(--radius);
+      padding:22px;
+      box-shadow: 0 6px 30px rgba(2,6,23,0.6), inset 0 1px rgba(255,255,255,0.02);
+      backdrop-filter: blur(4px);
+    }
+
+    .hero{
+      display:flex;
+      gap:20px;
+      align-items:center;
+    }
+
+    .hero .img-wrap{
+      width:180px;
+      height:260px;
+      border-radius:14px;
+      overflow:hidden;
+      flex-shrink:0;
+      background:linear-gradient(180deg,#111,#222);
+      display:flex;align-items:center;justify-content:center;
+      border:1px solid rgba(255,255,255,0.03);
+    }
+    .img-wrap img{width:100%;height:100%;object-fit:cover;display:block}
+
+    .hero h1{
+      margin:0 0 8px 0;font-size:22px;letter-spacing:0.3px;
+    }
+    .subtitle{color:var(--muted);font-size:13px;margin-bottom:12px}
+
+    .tag{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--glass);font-size:13px;color:var(--accent);border:1px solid rgba(159,184,255,0.06)}
+
+    .about{
+      margin-top:18px;color: #dbe6ff;
+    }
+
+    /* Right column */
+    .side{
+      position:relative; height:100%;
+      display:flex;flex-direction:column;gap:18px;
+    }
+
+    .panel{padding:16px;border-radius:14px;background:linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.02)}
+
+    h2{margin:0 0 8px 0;font-size:16px}
+    p.small{margin:0;color:var(--muted);font-size:14px}
+
+    /* Gallery */
+    .gallery{
+      display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px
+    }
+    .thumb{height:70px;border-radius:8px;overflow:hidden;border:1px solid rgba(255,255,255,0.03)}
+    .thumb img{width:100%;height:100%;object-fit:cover}
+
+    /* Lyrics / Quote */\    
+    blockquote{margin:0;padding:12px;border-left:3px solid var(--accent);color:var(--muted);background:linear-gradient(90deg, rgba(159,184,255,0.02), transparent);border-radius:8px}
+
+    /* Footer / controls */
+    .controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+    .btn{padding:8px 12px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.06);font-weight:600;cursor:pointer}
+    .btn.accent{border-color:rgba(159,184,255,0.14);background:linear-gradient(180deg, rgba(159,184,255,0.06), rgba(159,184,255,0.02));color:var(--bg)}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .container{grid-template-columns:1fr; padding:18px}
+      .hero{flex-direction:row}
+      .side{order:2}
+    }
+
+    @media (max-width:420px){
+      .img-wrap{width:140px;height:200px}
+    }
+
+    /* small print */
+    .credits{font-size:12px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <div class="hero">
+        <div class="img-wrap">
+          <!-- Substitua o caminho abaixo por sua imagem: /images/coat-guy.jpg -->
+          <img src="https://i.pinimg.com/736x/98/27/ca/9827ca3ca5d1055c649f811b4f7421fa.jpg" alt="Coat Guy">
+        </div>
+        <div>
+          <span class="tag">Personagem / Estética</span>
+          <h1>Coat Guy — "No, I'm Not a Human"</h1>
+          <div class="subtitle">Um site fanpage dedicada ao Coat Guy de NINAH(No, Im Not A Human).</div>
+          <div class="about">
+            <p>Coat Guy é uma figura enigmática que aparece em "No, I'm Not a Human" — aqui criamos uma página simples e elegante para apresentar a estética, letras, imagens e curiosidades.</p>
+            <p class="credits">Design responsivo | Feito com HTML &amp; CSS</p>
+          </div>
+        </div>
+      </div
+       
+
+      <div style="margin-top:18px">
+        <h2>Letra / Trecho</h2>
+        <blockquote>
+          "No, I'm not a human" — É um jogo de terror psicológico que tem como objetivo o player "caber decidir quem deve entrar ou não que pode custar sua vida."
+      </div>
+
+      <div style="margin-top:18px" class="controls">
+        <button class="btn">Ouvir</button>
+        <button class="btn accent">Galeria</button>
+        <button class="btn">Biografia</button>
+      </div>
+    </section>
+
+    <aside class="side">
+      <div class="panel">
+        <h2>Galeria</h2>
+        <div class="gallery">
+          <div class="thumb"><img src="https://i.pinimg.com/736x/51/52/c7/5152c7849051560a2659183ee36e8175.jpg" alt="thumb1"></div>
+          <div class="thumb"><img src="https://i.pinimg.com/736x/ca/7d/96/ca7d96ea2fcf88cb88c2d91bf42d4efb.jpg" alt="thumb2"></div>
+          <div class="thumb"><img src="https://i.pinimg.com/736x/db/3d/29/db3d29a4789aef0b11f30f94ae2a63b6.jpg" alt="thumb3"></div>
+        </div>
+        <p class="small" style="margin-top:8px"> </p>
+      </div>
+
+      <div class="panel">
+        <h2>Curiosidades</h2>
+        <ul style="margin:8px 0 0 18px;color:var(--muted)">
+          <li>Inspiração: estética noir / cyberpunk</li>
+          <li>Identidade desconhecida</li>
+          <li>Presença marcante em capas e vídeos</li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h2>Contatos</h2>
+        <p class="small">@_kkmaryy | email: mariaclaracarvalhosilva77@gmail.com</p>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Dicas: - para mudar a imagem principal, edite o atributo src em <img src="/images/coat-guy.jpg"> - para alterar cores, modifique as variáveis em :root (ex: --accent) -->
+</body>
+</html>
